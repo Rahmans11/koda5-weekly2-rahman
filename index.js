@@ -49,7 +49,7 @@ import rahman from "./tasks/rahman/index.js";
 console.log("===========================================");
 // Use IIFE here
 (function taskRahman() {
-  // print triangle
+  // no 1 . print triangle
   // Success
   try {
     const printTriangle = rahman.triangle(5);
@@ -71,7 +71,7 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
-  //buat rentang
+  //no 2 . buat rentang
   // contoh 1
   try {
     const printRentang = rahman.buatRentang(1,5);
@@ -86,7 +86,7 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
-  // process numbers
+  // no 3 . process numbers
   // contoh 1
   try {
     const printProcess = rahman.processNumbers([1,2,3,4,5]);
@@ -98,6 +98,33 @@ console.log("===========================================");
   try {
     const printProcess = rahman.processNumbers([2,4,6,8]);
     console.log(printProcess);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // no 4 . penyambungan handling then catch dan async await
+  // handling then catch
+  // contoh berhasil
+  try {
+    const thenAndCatch = rahman.thenCatch(true);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // contoh gagal
+  try {
+    const thenAndCatch = rahman.thenCatch(false);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // handling async await
+  // contoh berhasil
+  try {
+    const asyncFunctHandle = rahman.asyncFunc(true);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // contoh gagal
+  try {
+    const asyncFunctHandle = rahman.asyncFunc(false);
   } catch (error) {
     console.log(error.message);
   }
