@@ -39,3 +39,67 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Task M. Fadhlul Rahman P
+ */
+
+import rahman from "./tasks/rahman/index.js";
+
+console.log("===========================================");
+// Use IIFE here
+(function taskRahman() {
+  // print triangle
+  // Success
+  try {
+    const printTriangle = rahman.triangle(5);
+    console.log(printTriangle);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // failed
+  try {
+    const printTriangle = rahman.triangle("abc");
+    console.log(printTriangle);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // failed
+  try {
+    const printTriangle = rahman.triangle(-1);
+    console.log(printTriangle);
+  } catch (error) {
+    console.log(error.message);
+  }
+  //buat rentang
+  // contoh 1
+  try {
+    const printRentang = rahman.buatRentang(1,5);
+    console.log(printRentang);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // contoh 2
+  try {
+    const printRentang = rahman.buatRentang(5,10);
+    console.log(printRentang);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // process numbers
+  // contoh 1
+  try {
+    const printProcess = rahman.processNumbers([1,2,3,4,5]);
+    console.log(printProcess);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // contoh 2
+  try {
+    const printProcess = rahman.processNumbers([2,4,6,8]);
+    console.log(printProcess);
+  } catch (error) {
+    console.log(error.message);
+  }
+})();
+console.log("===========================================");
