@@ -45,6 +45,7 @@ console.log("===========================================");
  */
 
 import rahman from "./tasks/rahman/index.js";
+import { processData } from "./tasks/rahman/task5.js";
 
 console.log("===========================================");
 // Use IIFE here
@@ -125,6 +126,19 @@ console.log("===========================================");
   // contoh gagal
   try {
     const asyncFunctHandle = rahman.asyncFunc(false);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // no 5. pembuatan callback processData
+  // contoh sukses
+  try {
+    const printProcessData = rahman.getDataFromServer(true, processData);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // contoh gagal
+  try {
+    const printProcessData = rahman.getDataFromServer(false, processData);
   } catch (error) {
     console.log(error.message);
   }
